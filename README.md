@@ -1,30 +1,32 @@
-[![arckhe-claudecode-manual — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudecode-manual/guia/)
-
 # arckhe-claudecode-manual — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-claudecode-manual](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudecode-manual/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-claudecode-manual/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-claudecode-manual/guia/](https://linnoff88-dev.github.io/arckhe-claudecode-manual/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `01-core-architecture/` | Conteúdo publicado |
-| `02-tool-system/` | Conteúdo publicado |
-| `03-agent-intelligence/` | Conteúdo publicado |
-| `04-interface/` | Conteúdo publicado |
-| `05-infrastructure/` | Conteúdo publicado |
-| `06-connectivity/` | Conteúdo publicado |
-| `07-unreleased-features/` | Conteúdo publicado |
-| `08-big-picture/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
+- `01-core-architecture`
+- `02-tool-system`
+- `03-agent-intelligence`
+- `04-interface`
+- `05-infrastructure`
+- `06-connectivity`
+- `07-unreleased-features`
+- `08-big-picture`
+- `DIAGRAMAS.md`
+- `curso`
+- `guia`
+- `index.html`
 
-## Navegação
+## Na mesma família (N14)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-claudecode-manual/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-claudecode-manual)
+Outros projetos do núcleo **N14** — Claude Code / Codex (ferramentas e cursos):
+
+- [claude-code-2-na-pratica](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [claude-gestor-agentes](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/guia/)
+- [medidor-de-limite](https://linnoff88-dev.github.io/arckhe-medidor-de-limite/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-claudecode-manual](https://github.com/linnoff88-dev/arckhe-claudecode-manual)
+ARCKHÉ AI · [arckhe-claudecode-manual](https://github.com/linnoff88-dev/arckhe-claudecode-manual)
